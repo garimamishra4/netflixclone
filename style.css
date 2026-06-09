@@ -1,0 +1,383 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url("https://mustafaselman.github.io/001-netflix-surveyform/background_image.jpg");
+  min-height: 100vh;
+  width: 100%;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+nav {
+  max-width: 70vw;
+  height: 100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav img {
+  width: 140px;
+  position: relative;
+  z-index: 10;
+}
+
+nav div {
+  display: flex;
+  gap: 12px;
+}
+
+.ok {
+  min-height: calc(100vh - 100px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  gap: 23px;
+  padding: 0 32px;
+  text-align: center;
+}
+
+.ok h1 {
+  font-size: 48px;
+  font-weight: 900;
+  max-width: 900px;
+}
+
+.ok span {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.email-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 14px 32px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 4px;
+  font-size: 18px;
+  border: 1px solid grey;
+  min-width: 350px;
+}
+
+input::placeholder {
+  color: rgb(200, 200, 200);
+}
+
+.x {
+  padding: 12px 24px;
+  background-color: red;
+  border: 1px solid red;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+}
+
+.x:hover {
+  background-color: rgb(193, 17, 25);
+}
+
+.x1 {
+  color: white;
+}
+
+.x2 {
+  background-color: transparent;
+  border: 1px solid grey;
+  padding: 8px 16px;
+}
+
+.separation {
+  background-color: rgb(45, 45, 45);
+  height: 7px;
+}
+
+.first {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 80vw;
+  margin: auto;
+  color: white;
+  padding: 70px 0;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.first > div {
+  flex: 1;
+}
+
+.first h1 {
+  font-size: 46px;
+  margin-bottom: 14px;
+}
+
+.first p {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.secimg {
+  position: relative;
+  display: inline-block;
+}
+
+.secimg img {
+  width: 100%;
+  max-width: 550px;
+  position: relative;
+  z-index: 2;
+}
+
+.secimg video {
+  position: absolute;
+  top: 21%;
+  left: 13%;
+  width: 73%;
+  height: 54%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.secimg2 {
+  position: relative;
+  display: inline-block;
+}
+
+.secimg2 img {
+  width: 100%;
+  max-width: 550px;
+  position: relative;
+  z-index: 2;
+}
+
+.secimg2 video {
+  position: absolute;
+  top: 9%;
+  left: 19%;
+  width: 61%;
+  height: 40%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.no-video img {
+  max-width: 520px;
+}
+
+.faq {
+  color: white;
+  text-align: center;
+  padding: 60px 34px;
+  background-color: black;
+}
+
+.faq h1 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+
+.faqbox {
+  transition: all 0.3s ease;
+  display: flex;
+  background-color: #2d2d2d;
+  color: white;
+  width: 70vw;
+  padding: 24px;
+  margin: 8px auto;
+  justify-content: space-between;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.faqbox:hover {
+  background-color: rgb(70, 70, 70);
+}
+
+.email-section {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.email-section span {
+  font-size: 20px;
+}
+
+footer {
+  color: white;
+  max-width: 70vw;
+  margin: auto;
+  padding: 50px 0;
+  background-color: black;
+}
+
+footer span {
+  display: block;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.r {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+footer a {
+  color: white;
+  margin: 2px;
+  padding: 4px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.footeritem {
+  display: flex;
+  flex-direction: column;
+}
+
+.f {
+  margin: 16px 0;
+}
+
+.m {
+  border-radius: 4px;
+  font-weight: bold;
+  background-color: transparent;
+  color: white;
+  border: 1px solid grey;
+  padding: 8px 16px;
+}
+
+@media only screen and (max-width: 1300px) {
+  nav {
+    max-width: 90vw;
+  }
+
+  .first {
+    max-width: 90vw;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .first > div {
+    flex: 100%;
+  }
+
+  .secimg img,
+  .secimg2 img {
+    max-width: 500px;
+  }
+
+  footer {
+    max-width: 90vw;
+  }
+
+  .r {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footeritem {
+    align-items: center;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  nav {
+    height: 80px;
+  }
+
+  nav img {
+    width: 95px;
+  }
+
+  .ok {
+    min-height: calc(100vh - 80px);
+  }
+
+  .ok h1 {
+    font-size: 32px;
+  }
+
+  .ok span {
+    font-size: 18px;
+  }
+
+  input {
+    width: 100%;
+    min-width: unset;
+    font-size: 16px;
+  }
+
+  .x {
+    font-size: 15px;
+  }
+
+  .first {
+    padding: 45px 0;
+  }
+
+  .first h1 {
+    font-size: 32px;
+  }
+
+  .first p {
+    font-size: 18px;
+  }
+
+  .secimg img,
+  .secimg2 img {
+    max-width: 320px;
+  }
+
+  .secimg video {
+    top: 21%;
+    left: 13%;
+    width: 73%;
+    height: 54%;
+  }
+
+  .secimg2 video {
+    top: 9%;
+    left: 19%;
+    width: 61%;
+    height: 40%;
+  }
+
+  .faq h1 {
+    font-size: 30px;
+  }
+
+  .faqbox {
+    width: 90vw;
+    font-size: 18px;
+    padding: 18px;
+  }
+
+  .r {
+    grid-template-columns: 1fr;
+  }
+}
